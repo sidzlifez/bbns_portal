@@ -1,0 +1,56 @@
+{
+  "programs": [
+    {
+      "level": "Primary Wing (Classes I – V)",
+      "badge": "Foundation",
+      "description": "Activity-based foundational literacy, numeracy, environmental studies, art, and joyful learning habits.",
+      "highlights": [
+        "Foundational English, Nepali & Math",
+        "Interactive storytelling & arts",
+        "Personal attention & caring mentorship"
+      ]
+    },
+    {
+      "level": "Middle Wing (Classes VI – VIII)",
+      "badge": "Discovery",
+      "description": "Structured subject mastery designed to build curiosity, critical thinking, and strong study discipline.",
+      "highlights": [
+        "Science, Social Studies & Computer basics",
+        "Debates, quizzes & literary clubs",
+        "Regular formative assessments"
+      ]
+    },
+    {
+      "level": "Secondary Wing (Classes IX – X)",
+      "badge": "Board Readiness",
+      "description": "Focused secondary curriculum preparing students thoroughly for board examinations and higher secondary streams.",
+      "highlights": [
+        "Dedicated board exam test series",
+        "Remedial & doubt-clearing sessions",
+        "Digital results & attendance tracking"
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "icon": "bi-laptop",
+      "title": "Digital School Portal",
+      "desc": "Real-time access to attendance, exam marks, timetables, and notices for students & teachers."
+    },
+    {
+      "icon": "bi-book-half",
+      "title": "Resourceful Library",
+      "desc": "Curated textbooks, reference guides, Nepali literature, and quiet reading space."
+    },
+    {
+      "icon": "bi-flask",
+      "title": "Practical Learning Labs",
+      "desc": "Hands-on science demonstrations and foundational computer literacy sessions."
+    },
+    {
+      "icon": "bi-trophy",
+      "title": "Sports & Cultural Clubs",
+      "desc": "Balanced focus on athletics, traditional music, debates, and community service."
+    }
+  ]
+}

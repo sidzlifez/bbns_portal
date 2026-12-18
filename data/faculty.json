@@ -1,0 +1,32 @@
+{
+  "members": [
+    {
+      "name": "Head of Institution",
+      "role": "Principal",
+      "qualification": "M.A., B.Ed.",
+      "bio": "Guiding the school's academic vision, discipline, and community engagement in Shillong.",
+      "photo": ""
+    },
+    {
+      "name": "Senior Academic Coordinator",
+      "role": "Vice Principal",
+      "qualification": "M.Sc., B.Ed.",
+      "bio": "Overseeing curriculum standards, board exam readiness, and faculty mentoring.",
+      "photo": ""
+    },
+    {
+      "name": "Science & Mathematics Faculty",
+      "role": "Senior Teachers",
+      "qualification": "B.Sc. / M.Sc., B.Ed.",
+      "bio": "Building strong analytical foundations through concept-driven teaching and practical labs.",
+      "photo": ""
+    },
+    {
+      "name": "Languages & Humanities Faculty",
+      "role": "Senior Teachers",
+      "qualification": "M.A., B.Ed.",
+      "bio": "Fostering fluency in English, Nepali, and Social Sciences alongside literary excellence.",
+      "photo": ""
+    }
+  ]
+}

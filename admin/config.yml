@@ -1,0 +1,114 @@
+backend:
+  name: github
+  repo: YOUR_GITHUB_USERNAME/YOUR_REPO_NAME
+  branch: main
+  base_url: https://YOUR_SITE.pages.dev
+  auth_endpoint: api/auth
+
+# Direct local file uploads into your GitHub repo (No Cloudinary needed!)
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "site_content"
+    label: "School Website Content"
+    files:
+      - name: "settings"
+        label: "General Settings & Home Page"
+        file: "data/settings.json"
+        fields:
+          - { label: "School Full Name", name: "school_name", widget: "string" }
+          - { label: "Short Name", name: "short_name", widget: "string" }
+          - { label: "Tagline", name: "tagline", widget: "string" }
+          - { label: "Top Announcement Bar", name: "announcement", widget: "string" }
+          - { label: "School Portal Login URL", name: "portal_url", widget: "string" }
+          - { label: "Phone Display", name: "phone", widget: "string" }
+          - { label: "WhatsApp Number (with 91, no +)", name: "whatsapp_number", widget: "string" }
+          - { label: "Email", name: "email", widget: "string" }
+          - { label: "Address", name: "address", widget: "string" }
+          - { label: "Office Hours", name: "office_hours", widget: "string" }
+          - { label: "Hero Badge", name: "hero_badge", widget: "string" }
+          - { label: "Hero Headline", name: "hero_title", widget: "string" }
+          - { label: "Hero Subtitle", name: "hero_subtitle", widget: "text" }
+          - { label: "Hero Campus Photo", name: "hero_image", widget: "image", required: false }
+          - label: "Homepage Stats (4 Boxes)"
+            name: "stats"
+            widget: "list"
+            fields:
+              - { label: "Value (e.g. 500+)", name: "value", widget: "string" }
+              - { label: "Label", name: "label", widget: "string" }
+          - { label: "Principal Section Title", name: "principal_title", widget: "string" }
+          - { label: "Principal Name", name: "principal_name", widget: "string" }
+          - { label: "Principal Message", name: "principal_message", widget: "text" }
+          - { label: "Google Analytics ID (e.g. G-XXXXXXXXXX)", name: "google_analytics_id", widget: "string", required: false }
+
+      - name: "news"
+        label: "News & Public Notices"
+        file: "data/news.json"
+        fields:
+          - label: "Notices & News Items"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", time_format: false }
+              - { label: "Category", name: "category", widget: "select", options: ["Admissions", "Announcement", "Events", "Notice", "Achievement"] }
+              - { label: "Summary", name: "summary", widget: "text" }
+              - { label: "Photo (Optional)", name: "image", widget: "image", required: false }
+
+      - name: "gallery"
+        label: "Photo Gallery & Videos"
+        file: "data/gallery.json"
+        fields:
+          - label: "Gallery Photos"
+            name: "photos"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Category", name: "category", widget: "select", options: ["Campus", "Academics", "Sports", "Cultural"] }
+              - { label: "Caption", name: "caption", widget: "string", required: false }
+              - { label: "Upload Photo", name: "image", widget: "image", required: false }
+          - label: "YouTube Videos"
+            name: "videos"
+            widget: "list"
+            fields:
+              - { label: "Video Title", name: "title", widget: "string" }
+              - { label: "YouTube Link", name: "youtube_url", widget: "string", required: false }
+              - { label: "Description", name: "description", widget: "text", required: false }
+
+      - name: "faculty"
+        label: "Leadership & Faculty"
+        file: "data/faculty.json"
+        fields:
+          - label: "Faculty Members"
+            name: "members"
+            widget: "list"
+            fields:
+              - { label: "Full Name", name: "name", widget: "string" }
+              - { label: "Role / Position", name: "role", widget: "string" }
+              - { label: "Qualification", name: "qualification", widget: "string", required: false }
+              - { label: "Short Bio", name: "bio", widget: "text", required: false }
+              - { label: "Photo (Optional)", name: "photo", widget: "image", required: false }
+
+      - name: "academics"
+        label: "Academics & Facilities"
+        file: "data/academics.json"
+        fields:
+          - label: "Academic Programs"
+            name: "programs"
+            widget: "list"
+            fields:
+              - { label: "Wing / Level", name: "level", widget: "string" }
+              - { label: "Badge", name: "badge", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - label: "Key Highlights"
+                name: "highlights"
+                widget: "list"
+                field: { label: "Point", name: "point", widget: "string" }
+          - label: "Campus Facilities"
+            name: "facilities"
+            widget: "list"
+            fields:
+              - { label: "Bootstrap Icon (e.g. bi-laptop)", name: "icon", widget: "string", default: "bi-star" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "desc", widget: "text" }

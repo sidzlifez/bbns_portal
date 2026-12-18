@@ -1,0 +1,35 @@
+{
+  "photos": [
+    {
+      "title": "Morning Assembly & Campus Life",
+      "category": "Campus",
+      "caption": "Students gathering for morning prayers and daily announcements at Nongmensong campus.",
+      "image": ""
+    },
+    {
+      "title": "Science & Computer Learning",
+      "category": "Academics",
+      "caption": "Interactive classroom experiments and hands-on practical sessions.",
+      "image": ""
+    },
+    {
+      "title": "Annual Sports & Athletics Meet",
+      "category": "Sports",
+      "caption": "Team spirit, track events, and inter-house championships.",
+      "image": ""
+    },
+    {
+      "title": "Cultural & Literary Festival",
+      "category": "Cultural",
+      "caption": "Celebrating heritage, music, debate, and creative arts.",
+      "image": ""
+    }
+  ],
+  "videos": [
+    {
+      "title": "Campus Tour & Student Life Highlights",
+      "youtube_url": "",
+      "description": "Add any YouTube video link from the Admin CMS to showcase school events and ceremonies here."
+    }
+  ]
+}

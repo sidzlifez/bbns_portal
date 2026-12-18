@@ -1,0 +1,40 @@
+{
+  "school_name": "Bhanu Bhakta Nepali Proceeding Sec. School",
+  "short_name": "Bhanu Bhakta Sec. School",
+  "tagline": "Rooted in Heritage, Inspiring Academic Excellence",
+  "announcement": "Admissions Open for Academic Session 2026–27 | Portal Login now live for Students, Teachers & Parents!",
+  "portal_url": "https://sidzlifez1.pythonanywhere.com/login",
+  "phone": "+91 9856701460",
+  "whatsapp_number": "919856701460",
+  "email": "sidzlifez@gmail.com",
+  "address": "Nongmensong, Shillong - 793019, Meghalaya",
+  "office_hours": "Monday – Saturday: 8:30 AM – 3:00 PM (Closed on Sundays & Public Holidays)",
+  "established_year": "1985",
+  "hero_badge": "Admissions Open 2026–27",
+  "hero_title": "Shaping Bright Futures with Knowledge, Discipline & Culture",
+  "hero_subtitle": "A nurturing secondary institution in Nongmensong, Shillong dedicated to holistic education, moral values, and modern academic achievement.",
+  "hero_image": "",
+  "stats": [
+    {
+      "value": "500+",
+      "label": "Active Students"
+    },
+    {
+      "value": "30+",
+      "label": "Dedicated Faculty"
+    },
+    {
+      "value": "98%",
+      "label": "Board Pass Rate"
+    },
+    {
+      "value": "40+",
+      "label": "Years of Legacy"
+    }
+  ],
+  "principal_name": "Principal, Bhanu Bhakta Nepali Proceeding Sec. School",
+  "principal_title": "Message from the Principal",
+  "principal_message": "At Bhanu Bhakta Nepali Proceeding Sec. School, we believe true education balances academic rigor with compassion, cultural pride, and character. Together with our teachers, parents, and our new digital School Portal, we strive to give every student the guidance and confidence needed to succeed in life.",
+  "principal_photo": "",
+  "google_analytics_id": ""
+}
